@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lootbags:item/lootbag_uncommon_item_texture"
+  }
+}

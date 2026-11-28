@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SIS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": { "item": "minecraft:cobblestone" },
+    "C": { "item": "minecraft:chest" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": { "id": "lootbags:bag_opener", "count": 1 }
+}

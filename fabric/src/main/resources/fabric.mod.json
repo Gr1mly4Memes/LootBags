@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "${mod_id}",
+	"version": "${version}",
+	"name": "${mod_name}",
+	"description": "${description}",
+	"authors": [
+		"${mod_author}"
+	],
+	"contact": {
+		"sources": "https://github.com/srcres258/LootBagsRenewal"
+	},
+	"license": "${license}",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"mal.lootbags.LootBagsFabric"
+		],
+		"client": [
+			"mal.lootbags.LootBagsFabricClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=${fabric_loader_version}",
+		"fabric-api": "*",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=${java_version}"
+	}
+}

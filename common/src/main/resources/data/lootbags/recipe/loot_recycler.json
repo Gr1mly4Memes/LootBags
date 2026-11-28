@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SIS"
+  ],
+  "key": {
+    "S": { "item": "minecraft:cobblestone" },
+    "C": { "item": "minecraft:chest" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": { "id": "lootbags:loot_recycler", "count": 1 }
+}

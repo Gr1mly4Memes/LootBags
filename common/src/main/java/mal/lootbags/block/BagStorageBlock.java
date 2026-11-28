@@ -32,7 +32,7 @@ public class BagStorageBlock extends BaseEntityBlock {
 
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
-        if (level.getBlockEntity(pos) instanceof MenuProvider provider) {
+        if (!level.isClientSide() && level.getBlockEntity(pos) instanceof MenuProvider provider) {
             player.openMenu(provider);
         }
         return InteractionResult.SUCCESS;

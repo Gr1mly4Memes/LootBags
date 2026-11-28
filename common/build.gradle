@@ -12,7 +12,12 @@ neoForge {
     }
 }
 
+repositories {
+    maven { url = 'https://maven.blamejared.com' }
+}
+
 dependencies {
+    compileOnly("mezz.jei:jei-26.3-common-api:31.23.0.130")
     // Fabric and NeoForge both bundle Fabric Mixin, so it is safe to use it in common
     // If you need to update, check what version they are using to see what is compatible
     // https://github.com/neoforged/NeoForge/blob/26.3.x/gradle.properties#L37

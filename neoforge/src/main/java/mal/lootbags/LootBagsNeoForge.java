@@ -4,6 +4,7 @@ import mal.lootbags.client.BagOpenerScreen;
 import mal.lootbags.client.BagStorageScreen;
 import mal.lootbags.client.LootRecyclerScreen;
 import mal.lootbags.command.LootBagsCommand;
+import mal.lootbags.jei.LootBagsJei;
 import mal.lootbags.config.LootBagsConfig;
 import mal.lootbags.loot.LootBagModifier;
 import mal.lootbags.menu.BagOpenerMenu;
@@ -20,7 +21,9 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.event.config.ModConfigEvent;
 import net.neoforged.fml.loading.FMLEnvironment;
+import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
+import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.common.extensions.IMenuTypeExtension;
 import net.neoforged.neoforge.common.loot.IGlobalLootModifier;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
@@ -89,6 +92,7 @@ public class LootBagsNeoForge {
         eventBus.addListener(this::onConfigLoad);
         if (FMLEnvironment.getDist() == Dist.CLIENT) {
             eventBus.addListener(this::registerScreens);
+            NeoForge.EVENT_BUS.addListener(ClientPlayerNetworkEvent.LoggingIn.class, event -> LootBagsJei.onWorldJoin());
         }
     }
 

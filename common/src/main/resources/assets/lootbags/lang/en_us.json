@@ -7,10 +7,24 @@
   "item.lootbags.patient_loot_bag": "Patient Loot Bag",
   "item.lootbags.artificial_loot_bag": "Artificial Loot Bag",
   "item.lootbags.bacon_loot_bag": "Bacon Loot Bag",
+  "item.lootbags.worn_out_loot_bag": "Worn Out Loot Bag",
+  "item.lootbags.soaryn_loot_bag": "Soaryn Bag",
+  "item.lootbags.wyld_loot_bag": "Wyld Bag",
+  "item.lootbags.bat_loot_bag": "Bat Bag",
+  "item.lootbags.darkosto_loot_bag": "Darkosto Bag",
+  "item.lootbags.waffle_loot_bag": "Waffle Loot Bag",
 
   "block.lootbags.bag_storage": "Bag Storage",
   "block.lootbags.bag_opener": "Bag Opener",
   "block.lootbags.loot_recycler": "Loot Recycler",
+
+  "item.lootbags.bag_storage": "Bag Storage",
+  "item.lootbags.bag_opener": "Bag Opener",
+  "item.lootbags.loot_recycler": "Loot Recycler",
+
+  "tooltip.lootbags.bag_storage.stored": "Stored:",
+  "tooltip.lootbags.bag_storage.needed": "Needed:",
+  "tooltip.lootbags.bag_storage.switch_bag_type": "Cycle Bag",
 
   "jei.lootbags.loot_bag": "Loot Bags",
   "jei.lootbags.info": "Right-click to open and receive loot. Loot bags can drop from mobs and chests.",

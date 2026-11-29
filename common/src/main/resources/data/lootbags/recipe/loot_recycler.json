@@ -6,9 +6,9 @@
     "SIS"
   ],
   "key": {
-    "S": { "item": "minecraft:cobblestone" },
-    "C": { "item": "minecraft:chest" },
-    "I": { "item": "minecraft:iron_ingot" }
+    "S": "minecraft:cobblestone",
+    "C": "minecraft:chest",
+    "I": "minecraft:iron_ingot"
   },
   "result": { "id": "lootbags:loot_recycler", "count": 1 }
 }

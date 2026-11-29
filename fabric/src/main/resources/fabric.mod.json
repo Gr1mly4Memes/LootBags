@@ -14,10 +14,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"mal.lootbags.LootBagsFabric"
+			"gr1mly4memes.lootbags.LootBagsFabric"
 		],
 		"client": [
-			"mal.lootbags.LootBagsFabricClient"
+			"gr1mly4memes.lootbags.LootBagsFabricClient"
 		]
 	},
 	"depends": {
